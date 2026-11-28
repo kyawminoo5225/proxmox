@@ -1,2 +1,2 @@
-# proxmox
+# Proxmox
 Proxmox Diagram
